@@ -14,9 +14,8 @@ I manage infrastructure, build CI/CD pipelines and run everything from bare-meta
 
 - **Infrastructure operations:** deploying services, renewing SSL/TLS certificates, troubleshooting Azure App Service, and taking on AKS management
 - **Observability:** logging and monitoring with Grafana and VictoriaLogs
-- **CI/CD:** GitHub Actions pipelines that build, code-sign and notarize macOS applications
-- **Virtualization:** Proxmox VE and VMware ESXi on bare-metal servers, Linux VMs and isolated multi-subnet networks
-- **Cloud testing:** AWS environments provisioned with CloudFormation for load and resilience testing
+- **CI/CD:** GitHub Actions & Azure Devops pipelines that build,Test and Deploy to production
+- **Virtualization:** Proxmox VE and VMware ESXi on bare-metal servers
 - **Automation:** Python and Bash scripts that configure Cisco and Juniper virtual labs, plus n8n workflows
 
 ### 🧰 Tech stack
