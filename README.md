@@ -3,8 +3,8 @@
 **DevOps & Infrastructure Engineer at Infraxcode · Algiers, Algeria**\
 Microsoft Certified: Azure Administrator Associate (AZ-104) · AWS Certified Cloud Practitioner
 
-<img src="badges/az-104.png" width="100" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)" />&nbsp;&nbsp;
-<img src="badges/aws-cloud-practitioner.png" width="100" alt="AWS Certified Cloud Practitioner" />
+<img src="az-104.png" width="100" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)" />&nbsp;&nbsp;
+<img src="aws-cloud-practitioner.png" width="100" alt="AWS Certified Cloud Practitioner" />
 
 I manage infrastructure, build CI/CD pipelines and run everything from bare-metal hypervisors to cloud environments on Azure and AWS. I started as a backend developer, so I understand the applications I deploy and know where to look when they break.
 
