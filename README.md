@@ -1,18 +1,40 @@
-<h1 align="center">Hi 👋, I'm Amine Chabi</h1>
-<h3 align="center">Computer Science |Student</h3>
+# Hi, I'm Amine 👋
 
-- 🔭 I’m currently working on **improving my problem solving skills**
+**DevOps & Infrastructure Engineer at Infraxcode · Algiers, Algeria**\
+Microsoft Certified: Azure Administrator Associate (AZ-104) · AWS Certified Cloud Practitioner
 
-- 🌱 I’m currently learning **C++ , Algorithms ,Data structures**
+<img src="badges/az-104.png" width="100" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)" />&nbsp;&nbsp;
+<img src="badges/aws-cloud-practitioner.png" width="100" alt="AWS Certified Cloud Practitioner" />
 
-- 💬 Ask me about **HTML,C++,Javascript,python**
+I manage infrastructure, build CI/CD pipelines and run everything from bare-metal hypervisors to cloud environments on Azure and AWS. I started as a backend developer, so I understand the applications I deploy and know where to look when they break.
 
-- 📫 How to reach me **chabiaminesifeddine@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/amine-chabi-a90b7822a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/amine-chabi-a90b7822a/" height="30" width="40" /></a>
-</p>
+### ⚙️ What I work on
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- **Infrastructure operations:** deploying services, renewing SSL/TLS certificates, troubleshooting Azure App Service, and taking on AKS management
+- **Observability:** logging and monitoring with Grafana and VictoriaLogs
+- **CI/CD:** GitHub Actions pipelines that build, code-sign and notarize macOS applications
+- **Virtualization:** Proxmox VE and VMware ESXi on bare-metal servers, Linux VMs and isolated multi-subnet networks
+- **Cloud testing:** AWS environments provisioned with CloudFormation for load and resilience testing
+- **Automation:** Python and Bash scripts that configure Cisco and Juniper virtual labs, plus n8n workflows
+
+### 🧰 Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Cloud | Azure (AKS, App Service, Entra ID), AWS (EC2, S3, CloudFormation, Client VPN) |
+| Containers and virtualization | Docker, Kubernetes (AKS, k3s), Proxmox VE, VMware ESXi |
+| CI/CD and automation | GitHub Actions, GitLab CI, Bash, Python, n8n |
+| Monitoring and logging | Grafana, VictoriaLogs |
+| Linux and networking | Ubuntu, TCP/IP, routing, subnetting, SSL/TLS |
+| Development | Java (Spring Boot), TypeScript, React, PostgreSQL, MySQL |
+
+### 🌱 Currently
+
+- Taking on management of AKS infrastructure
+- Deepening my Kubernetes and infrastructure-as-code skills
+
+### 📫 Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/amine-chabi-a90b7822a) · [Portfolio](https://amine2000s.github.io) · chabiaminesifeddine@gmail.com
